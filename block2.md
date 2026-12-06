@@ -8,7 +8,7 @@ New pairs! This block, both pairs are going to work with an AI agent. An agent i
 
 > Keep a **prompt log** in your team's shared document (not in the Codespace, remember: no hand edits there). Every time you write a prompt, paste it in and add one line: did it work, or did you have to fix it, and what did you change? This is the start of your team's prompt library.
 
-> Stuck after two tries? Ask your coach for the example prompt for that step. Looking is allowed, just write down what the example does that yours didn't.
+> Stuck after two tries? Open [`block2-prompt-examples.md`](block2-prompt-examples.md) and look at the example prompt for that step, and only that step. Looking is allowed, just write down in your prompt log what the example does that yours didn't.
 
 > **Watch your tokens.** Agents read your files again on every step, and a long chat gets read again with every message. So name the files in your prompt, and start a **new chat** for each step (keep the plan in your shared document, not in the chat). Your tool says you're out of tokens? Don't wait for it to reset: work on your partner's machine or switch tools, and tell your coach.
 
@@ -23,26 +23,28 @@ New pairs! This block, both pairs are going to work with an AI agent. An agent i
 | `business-rules.md` | Every business rule, with its source and conflicts | Block 1, new file in the first task |
 | `.github/copilot-instructions.md` | Your house rules, read by Copilot before every request | Block 1, you paste them in during setup |
 | `diagrams/` | Your Mermaid diagrams (pair BD) | This block |
-| `flawed-acceptance-criteria.md` | Three criteria with an error in them (pair AC) | Your coach gives it to you |
+| `flawed-acceptance-criteria.md` | Three criteria with an error in them (pair AC) | In the course repo, you let the agent save it here |
 
-The prompt log is not in this list. It stays in your team's shared document, because the "no hand edits" rule applies in the Codespace. The brief (`meridian-brief.md`) is in the workspace repo too, because the agent can only read what is in your workspace. Don't see it in the file list? Ask your coach.
+The prompt log is not in this list. It stays in your team's shared document, because the "no hand edits" rule applies in the Codespace. The brief (`meridian-brief.md`) is in the workspace too, because the agent can only read what is in your workspace.
 
 **How to read this block.** Every step starts with a **Read:** line (the files it works with, these exist already) and a **Create:** line (the file you make or change, and where it lives). The **Goal** is your *done when*: if the Goal is true, you move on. Not sure what to do now? Look at those lines first, then ask your coach.
 
-**Your block at a glance.** This is a rough guide, not a rule. Setting up and the first task take about 10 minutes, the last 10 minutes are for your context pack and your best and worst prompt.
+**Your block at a glance.** In this order:
 
 | Part | Pair AC | Pair BD |
 |---|---|---|
-| Setting up and the first task | 10 min | 10 min |
-| Step 1: plan before you act | 20 min | 15 min |
-| Step 2: execute | 25 min | 20 min |
-| Step 3 | 15 min (house rules) | 20 min (draw the flows) |
-| Step 4: reflect | none | 10 min |
-| Context pack and best/worst prompt | 10 min | 10 min |
+| Start | Setting up and the first agent task | Setting up and the first agent task |
+| Step 1 | Plan before you act | Plan before you act |
+| Step 2 | Execute, one part at a time | Execute the restructure |
+| Step 3 | Did it follow your house rules? | Draw the flows |
+| Step 4 | Nothing, go and help with the merge | Reflect |
+| End of the block | The whole team: merge, and one context pack | The whole team: merge, and one context pack |
+
+Your coach tells you when it's time to merge. Not done with your steps by then? Merge what you have: one backlog matters more than one more step.
 
 ---
 
-### Setting up (both pairs, about 10 minutes)
+### Setting up (both pairs)
 
 * **Read:** your team's shared document from Block 1, and `meridian-brief.md`
 * **Create:** a Codespace with Copilot in **Agent** mode, and your instructions in `.github/copilot-instructions.md`
@@ -59,6 +61,8 @@ An agent needs real files to work on, so we'll do this block in a GitHub Codespa
 * **Read:** your team's shared document
 * **Create:** `backlog.md`, `glossary.md`, `decisions.md`, `open-questions.md` and `business-rules.md` (new file)
 * **Done when:** the five files contain this morning's work, word for word the same
+
+> Your team didn't get far enough in Block 1? Ask your coach for the catch-up files after Block 1. They have the same five names: use them instead of your shared document, or to fill the gaps in it.
 
 **Goal:** the backlog ends up in `backlog.md`, the glossary in `glossary.md`, the decisions in `decisions.md`, the open questions in `open-questions.md` and the business rules in a new file `business-rules.md`. The content itself doesn't change, it only moves.
 
@@ -79,9 +83,7 @@ Now open the **Source Control** panel on the left. Every file the agent touched 
 
 Most teams miss the same things: regulatory complaints, extensions and escalations. You're going to let the agent add those. On top of that, a "previous session" left behind three acceptance criteria that aren't quite right, and you'll let the agent fix those too.
 
-About 60 minutes: step 1 takes 20, step 2 takes 25 and step 3 takes 15.
-
-Before you start, ask your coach for `flawed-acceptance-criteria.md` and let the agent save it in the workspace.
+Before you start, open `flawed-acceptance-criteria.md` in the course repo, copy it, and let the agent save it in the workspace.
 
 ### Step 1: plan before you act
 
@@ -140,8 +142,6 @@ A good prompt for this:
 ## Pair BD: restructuring the backlog and drawing the flows
 
 You're going to let the agent clean up the entire backlog in one go, and then turn it into process diagrams.
-
-About 65 minutes: step 1 takes 15, step 2 takes 20, step 3 takes 20 and step 4 takes 10.
 
 ### Step 1: plan before you act
 
@@ -212,16 +212,35 @@ This one isn't a prompt for the agent, it's a conversation with your partner. Wr
 
 ---
 
-### The last 10 minutes, both pairs
+### End of the block, the whole team: one backlog, one context pack
 
-* **Read:** your files in the workspace and your prompt log
-* **Create:** the context pack: one new document with three headings: backlog, open questions and prompt log
-* **Done when:** the pack holds the final backlog, the open questions and the prompt log, nothing else, and you picked your best and your worst prompt
+Until now, your two pairs worked in two separate Codespaces on the same backlog. Pair AC added stories and corrected three criteria, pair BD restructured everything and drew the flows. That's two versions of one backlog, and Block 3 needs one. So the four of you merge them now, in pair BD's Codespace, because their backlog has the new structure.
 
+* **Read:** pair AC's new stories and the "Corrected criteria" section in their `backlog.md`, pair AC's `.github/copilot-instructions.md`, and pair BD's `backlog.md` and `diagrams/`
+* **Create:** one merged `backlog.md` and one `.github/copilot-instructions.md` in pair BD's Codespace, and after that the **context pack**: one new document in your shared place, with three headings: backlog, open questions and prompt log
+* **Done when:** the merged backlog has every story of both pairs, the count adds up, and your team has one context pack. Not one per pair
+
+**Goal:** pair AC's new stories and corrected criteria are in pair BD's restructured backlog, written the same way as the stories around them, and nothing else changed.
+
+Pair AC opens their `backlog.md` and copies the part they added (that's reading, not editing, so the rule still holds). Then you write the merge prompt in pair BD's Codespace.
+
+A good prompt for this:
+* Contains pair AC's new stories and corrected criteria, and says where they come from
+* Asks the agent to write them in the same format and with the same glossary terms as the stories already in `backlog.md`
+* Forbids changing the meaning of any story, and changing or removing the stories that are already there
+* Asks for a reference to `diagrams/extension-flow.md` or `diagrams/main-flow.md` in the new stories where they fit
+* Keeps the business customer question in `open-questions.md`, and not in the backlog
+
+Then check it:
+* Count the stories: pair BD's backlog plus pair AC's new ones. Does the total match? Did the agent quietly merge two stories into one?
+* Open the Source Control panel. Did the agent only add, or did it also touch stories that were already there?
+* Pair AC improved the instructions file in step 3, or added lines to `decisions.md` or `open-questions.md`? Bring those across too, through the agent.
+
+Then the context pack:
 * Ask the agent to show you the final content of each file and paste it back into your team's shared document.
-* Now build your **context pack**: one short document with three parts, each under its own heading: the backlog, the open questions and your prompt log. Leave the rest in your shared document. The smaller the pack, the less your next tool has to read.
+* Build your **context pack**: one short document with three parts, each under its own heading: the backlog, the open questions and your prompt log (both pairs' prompts). Leave the rest in your shared document. The smaller the pack, the less your next tool has to read.
 * Why? In Block 3 you'll work in a different tool (most of you in Claude.ai), and that tool knows nothing about today. Your work doesn't live in a chat, it lives in files, and the context pack is how it travels with you.
-* Pick your **best** and your **worst** prompt from your log. You'll be asked for them in Retro 2.
+* Each pair picks its **best** and its **worst** prompt from the log. You'll be asked for them in Retro 2.
 
 ### Done?
 
@@ -236,12 +255,13 @@ Pair BD:
 * Both diagrams render, and the main flow doesn't close complaints automatically
 * Your reflection is in `decisions.md`
 
-Both pairs:
+The whole team:
 * Your instructions file is better than it was this morning
+* One merged backlog with the stories of both pairs, and the count adds up
 * Everything is back in your team's shared document
-* Your context pack is ready: backlog, open questions and prompt log, nothing else
+* One context pack for the team: backlog, open questions and prompt log, nothing else
 * Your prompt log has every prompt you wrote, each with a one-line verdict
-* You picked your best and your worst prompt
+* Each pair picked its best and its worst prompt
 
 What you learned in this block:
 * What the difference is between chatting with AI and letting an agent work on your files
@@ -249,4 +269,5 @@ What you learned in this block:
 * How to check what an agent really did, by reading the changes instead of its summary
 * How an instructions file in the project gives an agent your team's rules
 * What a prompt needs to contain to keep an agent on a leash
+* How to bring two versions of the same work together without losing anything
 * Why your work has to live in files you can carry to another tool, and not in one chat

@@ -6,7 +6,7 @@ One thing we want you to do after every single prompt: check two or three things
 
 **What this block is for.** You learn to give an AI the source, the task, the format and the rules it needs, and to check what comes back. By the end of the block your team has a first backlog, a glossary, business rules, a domain model and a short instructions file. Everything you make goes into one shared place, and in Block 2 we move it into files.
 
-**Set up your team's shared place (5 minutes, both pairs together).**
+**Set up your team's shared place (both pairs together).**
 
 * **Read:** nothing yet
 * **Create:** one shared place for your team's work: a Word document, a OneNote page, a Teams chat, whatever works for you. Give it four sections: **Backlog**, **Glossary**, **Decisions** and **Open questions**
@@ -22,7 +22,7 @@ You add three more sections during the morning when you need them: **Business ru
 
 Not sure what to do now? Look at these three lines first. Still not sure after that? Ask your coach. It means the exercise isn't clear enough, not that you're doing it wrong.
 
-**Where things live.** The course files (`meridian-brief.md` and the cheat sheets) are shared by your coach. Everything you create today goes in your team's shared place. You rotate partners every block, and Block 2 builds on what you made in Block 1, so everybody in the team has to be able to find it. Your sections:
+**Where things live.** The course files (`meridian-brief.md` and the cheat sheets) are in this repo. Everything you create today goes in your team's shared place. You rotate partners every block, and Block 2 builds on what you made in Block 1, so everybody in the team has to be able to find it. Your sections:
 
 | Section | Made by | In | What it is for |
 |---|---|---|---|
@@ -32,17 +32,21 @@ Not sure what to do now? Look at these three lines first. Still not sure after t
 | Glossary | Pair CD | Prompts 1 and 2 | One definition per term |
 | Business rules | Pair CD | Prompt 3 | Every rule the system must enforce, with its source and conflicts |
 | Diagrams | Pair CD | Prompt 4 | The domain model in Mermaid |
-| Instructions | Your whole team | The last 15 minutes | Your house rules for the AI |
+| Instructions | Your whole team | End of the block | Your house rules for the AI |
 
-**Your block at a glance.** This is a rough guide, not a rule. The block is 90 minutes: about 5 for the shared place, about 65 for your prompts, 15 for the instructions file and a few minutes of room.
+**Your block at a glance.** In this order:
 
 | Part | Pair AB | Pair CD |
 |---|---|---|
-| Prompt 1 | 15 min | 15 min |
-| Prompt 2 | 20 min | 15 min |
-| Prompt 3 | 20 min | 20 min |
-| Prompt 4 | 10 min | 15 min |
-| Left over | Prepare questions for the client | A few minutes to share with pair AB |
+| Start | The shared place, together | The shared place, together |
+| Prompt 1 | Understand before you build | Audit the terminology |
+| Prompt 2 | The user story backlog | Build the glossary |
+| Prompt 3 | Acceptance criteria for the core flow | Extract the business rules |
+| Prompt 4 | Interrogate the output | A domain model diagram |
+| Time left? | Prepare questions for the client | Share your glossary with pair AB |
+| End of the block | Your house rules, with the whole team | Your house rules, with the whole team |
+
+Your coach tells you when it's time for the house rules. Not done with your prompts by then? Stop anyway, the house rules matter more.
 
 ---
 
@@ -241,7 +245,7 @@ cardinality.
 
 ---
 
-## The last 15 minutes, with your whole team: write your house rules
+## End of the block, with your whole team: write your house rules
 
 By now you've probably typed "use only the source", "quote it" and "label inferences" about five times. That's annoying, and it's easy to forget one of them. So let's write them down once.
 
@@ -268,7 +272,7 @@ handle contradictions, and our glossary terms. Keep it under 20 lines.
 
 ### Done?
 
-Before Retro 1 at 11:00, your team should have:
+Before Retro 1, your team should have:
 
 * An open-questions list with real entries in it, the auto-close conflict being one of them
 * A first backlog, with a source quote for every story

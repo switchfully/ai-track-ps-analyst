@@ -4,13 +4,13 @@ Last rotation of the day! This block, both pairs are going to connect their AI t
 
 What we want you to notice is the difference between an AI that answers from what it was trained on ("this is what energy regulation usually looks like") and an AI that reads Meridian's actual document and quotes it back to you.
 
-One more thing before you start: if you worked in another tool this morning (M365 Copilot, for example), the tool you use now knows nothing about it. That's the price of the connector: it lives in Claude, your work doesn't. So you bring your work with you, in the **context pack** you made at the end of Block 2.
+One more thing before you start: if you worked in another tool this morning (M365 Copilot, for example), the tool you use now knows nothing about it. That's the price of the connector: it lives in Claude, your work doesn't. So you bring your work with you, in your team's **context pack** from the end of Block 2.
 
 **This block, you write all the prompts yourself.** No hints about wording this time. For every task we only tell you what the result has to look like, and how you check it. You've had a whole day of practice, so now it's up to you.
 
 > Keep adding to your **prompt log** in your team's shared document: the prompt, and one line on whether it worked or what you had to fix.
 
-> Stuck after two tries? Ask your coach for the example prompt for that step. Looking is allowed, just write down what the example does that yours didn't.
+> Stuck after two tries? Open [`block3-prompt-examples.md`](block3-prompt-examples.md) and look at the example prompt for that step, and only that step. Looking is allowed, just write down in your prompt log what the example does that yours didn't.
 
 > **Watch your tokens.** Agents read your files again on every step, and a long chat gets read again with every message. So name the files in your prompt, and start a **new chat** for each step (keep the plan in your shared document, not in the chat). Your tool says you're out of tokens? Don't wait for it to reset: work on your partner's machine or switch tools, and tell your coach.
 
@@ -22,28 +22,30 @@ One more thing before you start: if you worked in another tool this morning (M36
 | `review-notes.md` | Pair BC | Step 2 | The traceability and regulation checks |
 | `pre-mortem.md` | Pair BC | Step 3 | The six reasons the project failed |
 | `steering-committee-review.md` | Pair BC | Step 4 | The review document with a readiness status |
-| the skill folder, with `SKILL.md` | Both pairs | The last 25 minutes | The skill you build and swap |
+| the skill folder, with `SKILL.md` | Both pairs | End of the block | The skill you build and swap |
 | `prompt-log` | Both pairs | All block | Your prompts, with a one-line verdict each (in the shared document, as before) |
 
 The regulatory standards are a course file too: `meridian-regulatory-standards.md`. You read it through the server, and you use the file to check what the AI quoted.
 
 **How to read this block.** Every step starts with a **Read:** line (what it works with, these exist already) and a **Create:** line (what you make, and where it lives). "The result is good when" is your *done when*. Not sure what to do now? Look at those lines first, then ask your coach.
 
-**Your block at a glance.** This is a rough guide, not a rule. The skill in the last 25 minutes is the part to protect: cut the swap if you must, not the drafting.
+**Your block at a glance.** In this order:
 
 | Part | Pair AD | Pair BC |
 |---|---|---|
-| Setting up | 10 min | 10 min |
-| Step 1: feel the difference | 10 min | 10 min |
-| Hand over your work | 10 min | 10 min |
-| Step 2 | 20 min (the audit) | 15 min (review) |
-| Step 3 | 15 min (fix the Critical findings) | 10 min (pre-mortem) |
-| Step 4 | none | 10 min (review document) |
-| The last 25 minutes | skill | skill |
+| Start | Setting up | Setting up |
+| Step 1 | Feel the difference | Feel the difference |
+| Hand over | Your context pack | Your context pack, and the brief |
+| Step 2 | The audit | Traceability and regulation review |
+| Step 3 | Fix the Critical findings | The pre-mortem |
+| Step 4 | Nothing, start on the skill | The review document |
+| End of the block | Build a skill and swap | Build a skill and swap |
+
+Your coach tells you when it's time for the skill. Not done with your steps by then? Start on the skill anyway. Cut the swap if you must, not the drafting.
 
 ---
 
-### Setting up (both pairs, about 10 minutes)
+### Setting up (both pairs)
 
 * **Read:** nothing yet, the standards come in step 1
 * **Create:** the connector in Claude.ai (Option 1), or `.vscode/mcp.json` in your Codespace (Option 2)
@@ -102,14 +104,16 @@ For the second run, you write the extra sentence that makes the AI use the serve
 
 ### Both pairs: hand over your work
 
-* **Read:** your context pack from the end of Block 2
-* **Create:** a new chat that has your context pack in it, and the connector on if you're in Claude.ai
+* **Read:** your team's context pack from the end of Block 2. Pair BC: also `meridian-brief.md`, you need it in step 2
+* **Create:** a new chat that has your context pack in it (and the brief, for pair BC), and the connector on if you're in Claude.ai
 * **Done when:** the AI listed every part it received, the number of stories matches your own count, and nothing is cut off
 
-Open a **new** chat (with the connector on, if you're in Claude.ai) and attach or paste your context pack. Before you ask it to do anything with it, check what actually arrived. You write that prompt yourself.
+Open a **new** chat (with the connector on, if you're in Claude.ai) and attach or paste your context pack. Pair BC attaches `meridian-brief.md` as well: the server only has the regulation, not the brief. Before you ask it to do anything with it, check what actually arrived. You write that prompt yourself.
+
+> No context pack, or is it missing half of the backlog? Ask your coach for the catch-up context pack after Block 2, and use that one.
 
 The result is good when the AI:
-* lists every part it received (backlog, open questions, prompt log)
+* lists every part it received (backlog, open questions, prompt log, and the brief for pair BC)
 * tells you how many stories it sees in the backlog
 
 Then check it:
@@ -208,7 +212,7 @@ Then check it:
 
 ---
 
-## Both pairs, the last 25 minutes: build a skill
+## Both pairs, end of the block: build a skill
 
 You've written a lot of instructions for the same kind of check by now. A skill saves you that work. It's a folder with a `SKILL.md` file in it, which tells the AI how to do one specific task. The AI only reads the short description of each skill it has, and loads the full instructions when your request matches that description.
 

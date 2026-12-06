@@ -6,11 +6,11 @@ New pairs! This block, both pairs are going to work with an AI agent. An agent i
 
 ---
 
-### Setting up (both pairs, about 10 minutes)
+### Setting up (both pairs)
 
 An agent needs real files to work on, so we'll do this block in a GitHub Codespace. That's basically VS Code running in your browser, nothing to install. One laptop per pair is enough.
 
-* Open the Meridian workspace repo (your coach gives you the link) and click **Code** → **Codespaces** → **Create codespace on main**. Sign in with your GitHub account if it asks.
+* Open the Meridian workspace repo, <https://github.com/switchfully/ai-track-ps-analyst-meridian-starter>, and click **Code** → **Codespaces** → **Create codespace on main**. Sign in with your GitHub account if it asks.
 * Open the Copilot chat panel. If Copilot asks you to, enable **GitHub Copilot Free** (no credit card needed). Then switch the chat from **Ask** to **Agent**.
 * Paste your team's instructions file from Block 1 into `.github/copilot-instructions.md`. From now on, Copilot reads this file automatically before every request you make in this workspace.
 * Time for your first agent task: getting this morning's work into the files.
@@ -34,9 +34,9 @@ Don't change the content, only put it in place.
 
 Most teams miss the same things: regulatory complaints, extensions and escalations. You're going to let the agent add those. On top of that, a "previous session" left behind three acceptance criteria that aren't quite right, and you'll let the agent fix those too.
 
-* Ask your coach for `flawed-acceptance-criteria.md` and let the agent save it in the workspace.
+* Open `flawed-acceptance-criteria.md` in the course repo, copy it, and let the agent save it in the workspace.
 
-### Prompt 1: plan before you act
+### Step 1: plan before you act
 
 ```
 Read backlog.md, glossary.md, business-rules.md and flawed-acceptance-criteria.md.
@@ -55,7 +55,7 @@ For every planned change, name the file and the source quote it's based on.
 * Read the plan before you let it do anything. Look at the three flawed criteria: do you agree with the error it found? Check each one in the brief yourself.
 * Did it plan the business customer question as a story? It shouldn't, that one is still an open question. Tell the agent.
 
-### Prompt 2: execute it, one step at a time
+### Step 2: execute it, one step at a time
 
 ```
 Execute the plan. After each of the three parts, stop and list what you changed before you
@@ -66,7 +66,7 @@ continue. Don't remove anything without asking me first, and don't invent source
 * Does the regulatory escalation go to compliance within 2 working days? Not 5 days, and not to the team leader?
 * Does the missed-deadline flow treat a missed 5-day target differently from a missed 8-week deadline? Only the 8-week one requires a letter to the customer.
 
-### Prompt 3: did it follow your house rules?
+### Step 3: did it follow your house rules?
 
 ```
 Check every story and acceptance criterion you added against the rules in
@@ -81,7 +81,7 @@ Check every story and acceptance criterion you added against the rules in
 
 You're going to let the agent clean up the entire backlog in one go, and then turn it into process diagrams.
 
-### Prompt 1: plan before you act
+### Step 1: plan before you act
 
 ```
 Read backlog.md and glossary.md. Without changing anything yet, make a restructuring plan
@@ -96,7 +96,7 @@ List every story that needs to change, and why.
 
 * Compare the plan with what you see in the backlog. Did it flag things that aren't actually a problem? Did it miss things that are?
 
-### Prompt 2: execute the restructure
+### Step 2: execute the restructure
 
 ```
 Execute the plan. Rules:
@@ -111,7 +111,7 @@ and list what you changed.
 * Pick three stories it changed. Do they still say what they said before?
 * Did it invent a source quote anywhere? Search for it in the brief.
 
-### Prompt 3: draw the flows
+### Step 3: draw the flows
 
 ```
 Based on backlog.md and meridian-brief.md, create two Mermaid diagrams, each in its own file
@@ -125,7 +125,7 @@ Then add a reference to the right diagram in every story it covers.
 * Open one of the diagram files and click the preview icon in the top right. Does it render?
 * Look at how a complaint gets closed in the main flow. Do you see the two reminders, the 14-day letter and the manual sign-off? Or does the diagram just close it automatically?
 
-### Prompt 4: reflect
+### Step 4: reflect
 
 This one isn't a prompt, it's a conversation with your partner. Write your answers in `decisions.md` (through the agent, of course).
 
@@ -135,13 +135,30 @@ This one isn't a prompt, it's a conversation with your partner. Write your answe
 
 ---
 
-### The last 5 minutes, both pairs
+### End of the block, the whole team: one backlog, one context pack
 
-* Ask the agent to show you the final content of each file and paste it back into your team's shared document. Your team needs it in Block 3.
+Do this in pair BD's Codespace. Pair AC copies the part of their `backlog.md` they added, and pastes it into this prompt:
+
+```
+Here are the stories and corrected criteria that pair AC added in their own workspace:
+
+[paste pair AC's new stories and the "Corrected criteria" section]
+
+Add them to backlog.md. Write them in the same format and with the same glossary terms as
+the stories that are already there, and add a reference to diagrams/main-flow.md or
+diagrams/extension-flow.md where a story fits one of them. Don't change the meaning of
+anything, don't change or remove the stories that are already in backlog.md, and keep the
+business customer question in open-questions.md. When you're done, list every story you
+added and the new total number of stories.
+```
+
+* Count it yourself: pair BD's stories plus pair AC's new ones. Does the total match?
+* Open the Source Control panel. Did the agent only add, or did it also touch the stories that were already there?
+* Paste everything back into your team's shared document, and build one context pack for the team: backlog, open questions and prompt log.
 
 ### Done?
 
-Before lunch at 12:45:
+Before lunch:
 
 Pair AC:
 * Regulatory complaint stories exist, with escalation to compliance within 2 working days
@@ -156,7 +173,8 @@ Pair BD:
 
 Both pairs:
 * Your instructions file is better than it was this morning
-* Everything is back in your team's shared document
+* One merged backlog with the stories of both pairs, and the count adds up
+* Everything is back in your team's shared document, and the team has one context pack
 
 What you learned in this block:
 * What the difference is between chatting with AI and letting an agent work on your files

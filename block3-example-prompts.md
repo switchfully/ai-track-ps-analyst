@@ -1,6 +1,6 @@
 ## Block 3: Grounding and skills
 
-**13:45-15:15** · 15 minutes of theory first, then 75 minutes to work. Pair AD and pair BC work in parallel.
+Pair AD and pair BC work in parallel.
 
 Last rotation of the day! This block, both pairs are going to connect their AI to a real source document: Meridian's regulatory standards. We serve that document through an MCP server we host ourselves. Once that works, both pairs will take what they learned today and turn it into a skill: a set of instructions the AI only loads when it actually needs them.
 
@@ -8,7 +8,7 @@ What we want you to notice is the difference between an AI that answers from wha
 
 ---
 
-### Setting up (both pairs, about 10 minutes)
+### Setting up (both pairs)
 
 Pick one of the two options below. Both work for everything we do in this block.
 
@@ -39,7 +39,7 @@ Option 2, GitHub Copilot in your Codespace from Block 2:
 
 ---
 
-### Both pairs, Prompt 1: feel the difference
+### Both pairs, step 1: feel the difference
 
 You're going to ask the same question twice: first in a chat without the connector, then in one with the connector.
 
@@ -51,13 +51,13 @@ what happens if a team leader doesn't respond to an extension request?
 When you ask it with the connector, add this line at the end: `Use the ai-track-standards server: call read_document with id "meridian-regulatory" and quote the relevant clause.`
 
 * Without the connector, the AI has never seen Meridian's rules. Did it tell you that, or did it come up with something that sounds plausible?
-* With the connector, ask your coach to show you `meridian-regulatory-standards.md` and look up the clause it quoted. Does it exist? Is it quoted correctly?
+* With the connector, open `meridian-regulatory-standards.md` in the course repo and look up the clause it quoted. Does it exist? Is it quoted correctly?
 
 ---
 
 ## Pair AD: auditing the backlog against the regulation
 
-### Prompt 2: the audit
+### Step 2: the audit
 
 ```
 Using the ai-track-standards server (read_document, id "meridian-regulatory"), audit our
@@ -73,7 +73,7 @@ Minor.
 * Take three findings and find the quoted clause in the document. Can't find a clause? Then the AI made it up. Write it down, it's great material for Retro 3.
 * Look at §4 (no automatic closure) and §2.3 (5 days versus 8 weeks) in particular. Is there still anything in your backlog that those sections don't allow?
 
-### Prompt 3: fix the critical findings
+### Step 3: fix the critical findings
 
 ```
 Rewrite the stories and acceptance criteria for every Critical finding. For each change,
@@ -88,7 +88,7 @@ add a note: what was wrong, and which clause it's based on.
 
 You're the senior analyst who reviews the package before the client gets to see it. The AI will find real issues, but it will also invent a few that aren't there. It's up to you to tell them apart.
 
-### Prompt 2: traceability and regulation in one review
+### Step 2: traceability and regulation in one review
 
 ```
 Review this requirements package before it goes to the client.
@@ -106,7 +106,7 @@ Review this requirements package before it goes to the client.
 * The satisfaction survey and the dashboards each get one sentence in Sarah's email. Did they grow into big features that nobody actually asked for?
 * Pick two of the "missing" findings and check them yourself. Are they really missing?
 
-### Prompt 3: the pre-mortem
+### Step 3: the pre-mortem
 
 ```
 Act as a red team. Imagine it's one year from now: the system was built exactly from this
@@ -117,7 +117,7 @@ quote the source that shows the risk is knowable today, or say explicitly it's s
 
 * Sort the 6 reasons into three piles: real (there's a source behind it), speculative and invented. Chances are you'll have something in every pile.
 
-### Prompt 4: the review document
+### Step 4: the review document
 
 ```
 Combine the review and the pre-mortem into one document for the steering committee:
@@ -133,7 +133,7 @@ Combine the review and the pre-mortem into one document for the steering committ
 
 ---
 
-## Both pairs, the last 25 minutes: build a skill
+## Both pairs, end of the block: build a skill
 
 You've written a lot of instructions for the same kind of check by now. A skill saves you that work. It's a folder with a `SKILL.md` file in it, which tells the AI how to do one specific task. The AI only reads the short description of each skill it has, and loads the full instructions when your request matches that description.
 
@@ -141,7 +141,7 @@ You've written a lot of instructions for the same kind of check by now. A skill 
 
 Pair AD builds `regulatory-check`, a skill that checks any requirement against Meridian's regulation. Pair BC builds `requirements-review`, a skill that reviews stories for traceability and testability.
 
-### Prompt 5: draft the skill
+### Step 5: draft the skill
 
 ```
 Write a skill file (SKILL.md) for the task we just did: [regulatory-check / requirements-review].
@@ -185,7 +185,7 @@ covered by the stories.
 
 ### Done?
 
-Before Retro 3 at 15:15:
+Before Retro 3:
 
 * Both pairs saw the difference between an answer with and without the connector
 * Pair AD did the audit, fixed the Critical findings and wrote down any invented clauses
